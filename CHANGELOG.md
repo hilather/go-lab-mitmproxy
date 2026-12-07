@@ -10,6 +10,26 @@ All notable user-visible and operator-visible changes are recorded here. This fi
 
 ### Changed
 
+- None.
+
+### Fixed
+
+- None.
+
+### Removed or deprecated
+
+- None.
+
+## 1.7.5 - 2026-12-07
+
+Patch after v1.7.4 from [PR #106](https://github.com/hilather/go-lab-mitmproxy/pull/106): Go toolchain go1.26.11. No behavior, API, MCP or configuration change. Notes: [docs/releases/v1.7.5.md](https://github.com/hilather/go-lab-mitmproxy/blob/v1.7.5/docs/releases/v1.7.5.md).
+
+### Added
+
+- None.
+
+### Changed
+
 - Go toolchain 1.26.10 → 1.26.11 (`go.mod` `toolchain`, CI `GO_VERSION` in `ci.yml` and `release.yml`, Dockerfile `golang:1.26.11-alpine`, D14 in `docs/01-architecture.md`, `docs/12-testing-strategy.md`, `docs/13-deployment.md`); go1.26.11 includes security fixes to cgo, the go command, the compiler, the linker and net/http.
 
 ### Fixed
